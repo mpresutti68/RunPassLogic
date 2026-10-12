@@ -93,8 +93,12 @@
     <PostBuildEvent>
       <Message>
       </Message>
-      <Command>xcopy /y "$(TargetPath)" "C:\Progetti\Exe\RunPass\"</Command>
+      <Command>xcopy /y "$(TargetPath)" "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\"
+attrib +R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
     </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>attrib -R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
+    </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <ClCompile>
@@ -116,8 +120,12 @@
     <PostBuildEvent>
       <Message>
       </Message>
-      <Command>xcopy /y "$(TargetPath)" "C:\Progetti\Exe\RunPass\"</Command>
+      <Command>xcopy /y "$(TargetPath)" "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\"
+attrib +R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
     </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>attrib -R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
+    </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
@@ -137,8 +145,12 @@
     <PostBuildEvent>
       <Message>
       </Message>
-      <Command>xcopy /y "$(TargetPath)" "C:\Progetti\Exe\RunPass\"</Command>
+      <Command>xcopy /y "$(TargetPath)" "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\"
+attrib +R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
     </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>attrib -R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
+    </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
@@ -160,8 +172,12 @@
     <PostBuildEvent>
       <Message>
       </Message>
-      <Command>xcopy /y "$(TargetPath)" "C:\Progetti\Exe\RunPass\"</Command>
+      <Command>xcopy /y "$(TargetPath)" "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\"
+attrib +R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
     </PostBuildEvent>
+    <PreBuildEvent>
+      <Command>attrib -R "C:\Micros\Simphony\WebServer\wwwroot\EGateway\Handlers\ExtensionApplications\RunPass\RunPassLogic.dll"</Command>
+    </PreBuildEvent>
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="CryptoLogic.h" />

@@ -38,13 +38,24 @@ int main() {
         std::cout << "[SUCCESSO] Licenza valida!\n";
 
         // Preparazione dati per il test TPNM
-        std::vector<int> cm = { 2, 4, 6 };
-        std::vector<int> cu = { 1, 2, 3, 4 };
+        std::vector<int> cm_tpnm = { 1, 2};
+        std::vector<int> cu_tpnm = { 20, 21 };
+        int ris_tpnm = LM_TPNMI(logica, cm_tpnm.data(), (int)cm_tpnm.size(), cu_tpnm.data(), (int)cu_tpnm.size());
+        std::cout << "Risultato elaborazione TPNM: " << ris_tpnm << "\n\n";
 
-        // 3. Esecuzione del test passando i puntatori (data) e le dimensioni (size) dei vector
-        int risultato = LM_TPNMI(logica, cm.data(), (int)cm.size(), cu.data(), (int)cu.size());
+        int ci = 1;      // Valore base (ci)
+        int cl = 5;    // Limite superiore (cl)
+        int ca = 1;      // Valore attuale (ca)
+        std::vector<int> cm_ccs = { }; // Array dei valori da saltare/ignorare
+        std::vector<int> cu_ccs = { };  // Array di altri valori rilevanti per il calcolo del limite (ls)
 
-        std::cout << "Risultato elaborazione TPNM: " << risultato << "\n";
+        int ris_ccs = LM_CCSI(
+            logica,
+            ci, cl, ca,
+            cm_ccs.data(), (int)cm_ccs.size(),
+            cu_ccs.data(), (int)cu_ccs.size()
+        );
+        std::cout << "Risultato elaborazione CCS: " << ris_ccs << "\n";
 
         // --- AGGIUNTA: Chiamata alla funzione GetMese ---
         int mese = LM_GetMese(logica);
